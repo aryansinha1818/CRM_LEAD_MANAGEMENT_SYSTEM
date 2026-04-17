@@ -67,21 +67,6 @@ Airtable (DB) + Gmail (Email) + Discord (Notifications)
 - Gmail SMTP
 - Airtable API
 
----
-
-## 📁 Project Structure
-
-project/
-├── backend/
-│   ├── controllers/
-│   ├── routes/
-│   ├── services/
-│   ├── utils/
-│   └── app.js
-├── frontend/
-│   ├── src/components/
-│   └── App.jsx
-└── README.md
 
 ---
 
