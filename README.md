@@ -149,16 +149,6 @@ GET /api/followups → Get follow-ups
 
 ---
 
-## 🚧 Future Improvements
-
-- Authentication & roles  
-- Analytics dashboard  
-- Bulk upload (CSV)  
-- SMS notifications  
-- Lead assignment  
-
----
-
 ## 👤 Author
 
 Aryan Sinha  
